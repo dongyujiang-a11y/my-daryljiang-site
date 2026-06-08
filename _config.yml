@@ -8,7 +8,7 @@ url: "https://dongyujiang-a11y.github.io"
 baseurl: "/my-daryljiang-site"
 author: "Dongyu Jiang"
 email: "dongyujiang@ucsb.edu"
-telar_theme: "trama" # Options: trama, paisajes, neogranadina, santa-barbara, austin, or custom
+telar_theme: "santa-barbara"
 logo: ""
 telar_language: en
 collection_mode: false
